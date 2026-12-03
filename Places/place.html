@@ -1,16 +1,20 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cafe I Am Here</title>
+    <title>Cafe I Am Here | Recommended Places</title>
     <link rel="stylesheet" href="../style.css">
 </head>
 
 <body>
 
-    <header>
+    <header class="site-header">
+
+        <h1>Recommended Places</h1>
+
         <nav>
             <ul>
                 <li><a href="../index.html">Home</a></li>
@@ -18,7 +22,35 @@
                 <li><a href="../contact.html">Contact</a></li>
             </ul>
         </nav>
+
     </header>
+
+    <aside class="guide-sidebar">
+
+        <h2>Visitor Guide</h2>
+
+        <h3>Before You Visit</h3>
+        <ul>
+            <li>Check the cafe's operating hours.</li>
+            <li>Prepare your budget.</li>
+            <li>Respect other customers.</li>
+        </ul>
+
+        <h3>Recommended For</h3>
+        <ul>
+            <li>Relaxing</li>
+            <li>Studying</li>
+            <li>Meeting friends</li>
+        </ul>
+
+        <h3>Explore More</h3>
+        <p>
+            Discover other recommended destinations on the homepage.
+        </p>
+
+        <a href="../index.html">View All Places</a>
+
+    </aside>
 
     <main class="place-page">
 
@@ -92,46 +124,52 @@
         </section>
 
         <section class="suggest-form">
-    <h2>Suggest a Place</h2>
 
-    <form>
+            <h2>Suggest a Place</h2>
 
-        <label for="place-name">Place Name:</label>
-        <input type="text" id="place-name" name="place-name" required>
+            <form>
 
-        <fieldset>
-            <legend>Category</legend>
+                <label for="place-name">Place Name:</label>
+                <input type="text" id="place-name" name="place-name" required>
 
-            <input type="radio" id="food" name="category" value="food">
-            <label for="food">Food</label>
+                <fieldset>
+                    <legend>Category</legend>
 
-            <input type="radio" id="study" name="category" value="study">
-            <label for="study">Study Spot</label>
+                    <input type="radio" id="food" name="category" value="food">
+                    <label for="food">Food</label>
 
-            <input type="radio" id="outdoors" name="category" value="outdoors">
-            <label for="outdoors">Outdoors</label>
-        </fieldset>
+                    <input type="radio" id="study" name="category" value="study">
+                    <label for="study">Study Spot</label>
 
-        <p>What's good about it?</p>
+                    <input type="radio" id="outdoors" name="category" value="outdoors">
+                    <label for="outdoors">Outdoors</label>
+                </fieldset>
 
-        <input type="checkbox" id="affordable" name="good-points" value="affordable">
-        <label for="affordable">Affordable</label>
+                <p>What's good about it?</p>
 
-        <input type="checkbox" id="wifi" name="good-points" value="wifi">
-        <label for="wifi">Good Wi-Fi</label>
+                <input type="checkbox" id="affordable" name="good-points" value="affordable">
+                <label for="affordable">Affordable</label>
 
-        <input type="checkbox" id="quiet" name="good-points" value="quiet">
-        <label for="quiet">Quiet</label>
+                <input type="checkbox" id="wifi" name="good-points" value="wifi">
+                <label for="wifi">Good Wi-Fi</label>
 
-        <label for="contact-email">Contact Email:</label>
-        <input type="email" id="contact-email" name="contact-email" required>
+                <input type="checkbox" id="quiet" name="good-points" value="quiet">
+                <label for="quiet">Quiet</label>
 
-        <button type="submit">Suggest Place</button>
+                <label for="contact-email">Contact Email:</label>
+                <input type="email" id="contact-email" name="contact-email" required>
 
-    </form>
-</section>
+                <button type="submit">Suggest Place</button>
+
+            </form>
+
+        </section>
 
     </main>
+
+    <footer>
+        <p>Recommended by Leynard Vera &middot; 2026</p>
+    </footer>
 
 </body>
 </html>
